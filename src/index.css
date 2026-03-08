@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bg-primary text-gray-100 font-mono min-h-screen;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-secondary;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-accent-secondary rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-accent-primary;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-accent-primary hover:bg-red-600 text-white rounded-lg 
+           font-medium transition-all duration-200 active:scale-95;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 bg-accent-secondary hover:bg-blue-800 text-white rounded-lg 
+           font-medium transition-all duration-200 active:scale-95;
+  }
+  .btn-outline {
+    @apply px-4 py-2 border border-gray-600 hover:border-accent-gold text-gray-300 
+           hover:text-accent-gold rounded-lg font-medium transition-all duration-200 active:scale-95;
+  }
+  .card {
+    @apply bg-bg-card rounded-xl border border-gray-800 shadow-lg;
+  }
+  .input-field {
+    @apply w-full px-3 py-2 bg-bg-secondary border border-gray-700 rounded-lg 
+           text-gray-200 placeholder-gray-500 focus:outline-none focus:border-accent-gold 
+           focus:ring-1 focus:ring-accent-gold transition-colors;
+  }
+  .select-field {
+    @apply w-full px-3 py-2 bg-bg-secondary border border-gray-700 rounded-lg 
+           text-gray-200 focus:outline-none focus:border-accent-gold 
+           focus:ring-1 focus:ring-accent-gold transition-colors appearance-none cursor-pointer;
+  }
+  .label-text {
+    @apply text-sm font-medium text-gray-400 mb-1 block;
+  }
+}
